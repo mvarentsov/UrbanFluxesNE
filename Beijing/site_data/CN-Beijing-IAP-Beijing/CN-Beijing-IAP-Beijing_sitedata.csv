@@ -1,0 +1,38 @@
+id;parameter;units;source;source_details;value_R500m;value_R1000m;value4uc_R500m;value4uc_R1000m
+1;latitude;degrees_north;sitedata_basic.csv;;39.97430417;39.97430417;;
+2;longitude;degrees_east;sitedata_basic.csv;;116.3712848;116.3712848;;
+3;ground_height;m;beijing_params.tif;FABDEM (pixel at mast coordinates);47;47;;
+4;measurement_height_above_ground;m;sitedata_basic.csv;;[8, 16, 47, 80, 140, 200, 280];[8, 16, 47, 80, 140, 200, 280];;
+5;impervious_area_fraction;1;beijing_params.tif;"value: ISA_FR; value4uc: ISA_FR4UC_GISext2";0.778100009683947;0.842672548352529;0.84843784570694;0.871466517448425
+6;tree_area_fraction;1;beijing_params.tif;"value: mean((Worldcover == 10) & ~is_isa); value4uc: sum((isin(Worldcover, [10]) & ~is_isa) * is_uc_GISext2) / sum(is_uc_GISext2)";0.220600302750751;0.156801208956574;0.150120770055271;0.127997501539583
+7;grass_area_fraction;1;beijing_params.tif;"value: mean(isin(Worldcover, [20, 30, 40, 90, 100]) & ~is_isa); value4uc: sum((isin(Worldcover, [20, 30, 40, 90, 100]) & ~is_isa) * is_uc_GISext2) / sum(is_uc_GISext2)";0.00117226721576343;0.000494387806459916;0.00137551384393445;0.000520879428226308
+8;bare_soil_area_fraction;1;beijing_params.tif;"value: mean((Worldcover == 60) & ~is_isa); value4uc: sum((isin(Worldcover, [60]) & ~is_isa) * is_uc_GISext2) / sum(is_uc_GISext2)";0.000127420349539503;3.18548844368502e-05;6.57854447099085e-05;1.4940479031834e-05
+9;water_area_fraction;1;beijing_params.tif;"value: mean((Worldcover == 80) & ~is_isa); value4uc: GIS_WATER_FR4UC_GISext2";0;0;0;0
+10;roof_area_fraction;1;beijing_params.tif;"value: GIS_BLD_FR; value4uc: GIS_BLD_FR4UC_GISext2";0.174856397266069;0.203379420980137;0.205172806978226;0.216791734099388
+11;road_area_fraction;1;beijing_params.tif;"value: GIS_ROAD_FR; value4uc: GIS_ROAD_FR4UC_GISext2";0.270263658187267;0.272935198245688;0.258929073810577;0.269064337015152
+12;other_paved_area_fraction;1;beijing_params.tif;"value: ISA_FR - GIS_BLD_FR - GIS_ROAD_FR; value4uc: ISA_FR4UC_GISext2 - GIS_BLD_FR4UC_GISext2 - GIS_ROAD_FR4UC_GISext2";0.33297995423061;0.366357929126705;0.384335964918137;0.385610446333885
+13;building_mean_height;m;beijing_params.tif;"value: GIS_BLD_H; value4uc: GIS_BLD_H4UC_GISext2";15.5739353484712;15.2964840176927;15.5739353484712;15.2964840176927
+17;canyon_height_width_ratio;1;beijing_params.tif;"value: GIS_BLD_H / GIS_CAN_W; value4uc: GIS_BLD_H4UC_GISext2 / GIS_CAN_W4UC_GISext2";0.157224319138094;0.202123636498883;0.19818724801865;0.22868991857908
+17a;canyon_height_width_ratio_from_WAI;1;"beijing_params.tif; ucp_utils.py";"value: GIS_WAI / (2 * (1 - GIS_BLD_FR)); value4uc: GIS_WAI4UC_GISext2 / (2 * (1 - GIS_BLD_FR4UC_GISext2))";0.26196925148554;0.312979150505042;0.31911367759237;0.339332443210916
+18;wall_to_plan_area_ratio;1;beijing_params.tif;"value: GIS_WAI; value4uc: GIS_WAI4UC_GISext2";0.432324503952579;0.498651264192944;0.507280457231198;0.531535948822079
+25;building_height_standard_deviation;m;beijing_params.tif;"value: GIS_BLD_H_STD; value4uc: GIS_BLD_H_STD4UC_GISext2";18.3897280384117;17.3135773729663;18.3897280384117;17.3135773729663
+100a;urban_canopy_area_fraction_cglc;1;PROBAV_LC100_global_v3.0.1_2019-nrt_BuiltUp-CoverFraction-layer_EPSG-4326.tif;"value: UC_FR_CGLC; value4uc: sum(minimum(is_uc_CGLC, is_uc_GISext2)) / sum(is_uc_GISext2)";0.894836213688681;0.953742986846074;0.97123088892336;0.982123716640431
+100b;urban_canopy_area_fraction_gis;1;beijing_params.tif;"value: UC_FR_GIS; value4uc: sum(minimum(is_uc_GIS, is_uc_GISext2)) / sum(is_uc_GISext2)";0.742432505440849;0.865940630140582;0.871154780828503;0.923047242643303
+100c;urban_canopy_area_fraction_gis_extended;1;"beijing_params.tif; PROBAV_LC100_global_v3.0.1_2019-nrt_BuiltUp-CoverFraction-layer_EPSG-4326.tif";"value: UC_FR_GISext2; value4uc: sum(minimum(is_uc_GISext2, is_uc_GISext2)) / sum(is_uc_GISext2)";0.852239489215414;0.938132513847085;1;1
+201;lcz_1_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[0]; value4uc: sum((LCZ == 1) * is_uc_GISext2) / sum(is_uc_GISext2)";0.0367735128771005;0.197529590002153;0.0431492712347264;0.20943817495131
+202;lcz_2_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[1]; value4uc: sum((LCZ == 2) * is_uc_GISext2) / sum(is_uc_GISext2)";0.160468091396068;0.204654890552988;0.188289903749705;0.218023694060821
+203;lcz_3_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[2]; value4uc: sum((LCZ == 3) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+204;lcz_4_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[3]; value4uc: sum((LCZ == 4) * is_uc_GISext2) / sum(is_uc_GISext2)";0.776137736301038;0.538676289390157;0.740691718438462;0.512301501353286
+205;lcz_5_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[4]; value4uc: sum((LCZ == 5) * is_uc_GISext2) / sum(is_uc_GISext2)";0.0266206594257929;0.0591392300547012;0.0278691065771067;0.0602366296345826
+206;lcz_6_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[5]; value4uc: sum((LCZ == 6) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+207;lcz_7_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[6]; value4uc: sum((LCZ == 7) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+208;lcz_8_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[7]; value4uc: sum((LCZ == 8) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+209;lcz_9_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[8]; value4uc: sum((LCZ == 9) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+210;lcz_10_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[9]; value4uc: sum((LCZ == 10) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+211;lcz_11_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[10]; value4uc: sum((LCZ == 11) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+212;lcz_12_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[11]; value4uc: sum((LCZ == 12) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+213;lcz_13_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[12]; value4uc: sum((LCZ == 13) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+214;lcz_14_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[13]; value4uc: sum((LCZ == 14) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+215;lcz_15_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[14]; value4uc: sum((LCZ == 15) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+216;lcz_16_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[15]; value4uc: sum((LCZ == 16) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+217;lcz_17_area_fraction;1;beijing_params.tif;"value: LC_FR_LCZ[16]; value4uc: sum((LCZ == 17) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0

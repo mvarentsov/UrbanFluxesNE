@@ -1,0 +1,38 @@
+id;parameter;units;source;source_details;value_R500m;value_R1000m;value4uc_R500m;value4uc_R1000m
+1;latitude;degrees_north;sitedata_basic.csv;;55.707187;55.707187;;
+2;longitude;degrees_east;sitedata_basic.csv;;37.522814;37.522814;;
+3;ground_height;m;params_msk_2025_final.tif;FABDEM (pixel at mast coordinates);191;191;;
+4;measurement_height_above_ground;m;sitedata_basic.csv;;[2, 11, 19];[2, 11, 19];;
+5;impervious_area_fraction;1;params_msk_2025_final.tif;"value: ISA_FR; value4uc: ISA_FR4UC_GISext2";0.415732840952502;0.518751194343589;0.692893505096436;0.687655925750732
+6;tree_area_fraction;1;params_msk_2025_final.tif;"value: mean((Worldcover == 10) & ~is_isa); value4uc: sum((isin(Worldcover, [10]) & ~is_isa) * is_uc_GISext2) / sum(is_uc_GISext2)";0.564083789634535;0.448882094400917;0.303758352183052;0.281353774942455
+7;grass_area_fraction;1;params_msk_2025_final.tif;"value: mean(isin(Worldcover, [20, 30, 40, 90, 100]) & ~is_isa); value4uc: sum((isin(Worldcover, [20, 30, 40, 90, 100]) & ~is_isa) * is_uc_GISext2) / sum(is_uc_GISext2)";0.0145167451929199;0.0285288871902669;0.00334817845546375;0.0277158914743759
+8;bare_soil_area_fraction;1;params_msk_2025_final.tif;"value: mean((Worldcover == 60) & ~is_isa); value4uc: sum((isin(Worldcover, [60]) & ~is_isa) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0.000230906427160966;0;0.000198553143150666
+9;water_area_fraction;1;params_msk_2025_final.tif;"value: mean((Worldcover == 80) & ~is_isa); value4uc: GIS_WATER_FR4UC_GISext2";0.0056666242200433;0.00360691763806612;0;0.00307587208226323
+10;roof_area_fraction;1;params_msk_2025_final.tif;"value: GIS_BLD_FR; value4uc: GIS_BLD_FR4UC_GISext2";0.0815930217751178;0.102203962035798;0.228836834430695;0.182044878602028
+11;road_area_fraction;1;params_msk_2025_final.tif;"value: GIS_ROAD_FR; value4uc: GIS_ROAD_FR4UC_GISext2";0.18238252896982;0.186349449009491;0.195400595664978;0.195104137063026
+12;other_paved_area_fraction;1;params_msk_2025_final.tif;"value: ISA_FR - GIS_BLD_FR - GIS_ROAD_FR; value4uc: ISA_FR4UC_GISext2 - GIS_BLD_FR4UC_GISext2 - GIS_ROAD_FR4UC_GISext2";0.151757290207564;0.230197783298299;0.268656075000763;0.310506910085678
+13;building_mean_height;m;params_msk_2025_final.tif;"value: GIS_BLD_H; value4uc: GIS_BLD_H4UC_GISext2";11.326960593055;21.4414926768464;11.326960593055;21.4414926768464
+17;canyon_height_width_ratio;1;params_msk_2025_final.tif;"value: GIS_BLD_H / GIS_CAN_W; value4uc: GIS_BLD_H4UC_GISext2 / GIS_CAN_W4UC_GISext2";0.0760261294406685;0.174774975137704;0.121016037565527;0.210472328132818
+17a;canyon_height_width_ratio_from_WAI;1;"params_msk_2025_final.tif; ucp_utils.py";"value: GIS_WAI / (2 * (1 - GIS_BLD_FR)); value4uc: GIS_WAI4UC_GISext2 / (2 * (1 - GIS_BLD_FR4UC_GISext2))";0.0885853929078997;0.207290964560644;0.295885665799283;0.405265206112964
+18;wall_to_plan_area_ratio;1;params_msk_2025_final.tif;"value: GIS_WAI; value4uc: GIS_WAI4UC_GISext2";0.162714886030816;0.372210013376648;0.456352253368714;0.662977501729008
+25;building_height_standard_deviation;m;params_msk_2025_final.tif;"value: GIS_BLD_H_STD; value4uc: GIS_BLD_H_STD4UC_GISext2";7.65012341246302;16.5445870585521;7.65012341246302;16.5445870585521
+100a;urban_canopy_area_fraction_cglc;1;PROBAV_LC100_global_v3.0.1_2019-nrt_BuiltUp-CoverFraction-layer_EPSG-4326.tif;"value: UC_FR_CGLC; value4uc: sum(minimum(is_uc_CGLC, is_uc_GISext2)) / sum(is_uc_GISext2)";0.558054885298548;0.690494777972959;0.80730920923497;0.891429440233153
+100b;urban_canopy_area_fraction_gis;1;params_msk_2025_final.tif;"value: UC_FR_GIS; value4uc: sum(minimum(is_uc_GIS, is_uc_GISext2)) / sum(is_uc_GISext2)";0.336304596969311;0.470889865596535;0.94320418010038;0.838745206137886
+100c;urban_canopy_area_fraction_gis_extended;1;"params_msk_2025_final.tif; PROBAV_LC100_global_v3.0.1_2019-nrt_BuiltUp-CoverFraction-layer_EPSG-4326.tif";"value: UC_FR_GISext2; value4uc: sum(minimum(is_uc_GISext2, is_uc_GISext2)) / sum(is_uc_GISext2)";0.356555456458558;0.561421826498192;1;1
+201;lcz_1_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[0]; value4uc: sum((LCZ == 1) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+202;lcz_2_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[1]; value4uc: sum((LCZ == 2) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+203;lcz_3_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[2]; value4uc: sum((LCZ == 3) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+204;lcz_4_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[3]; value4uc: sum((LCZ == 4) * is_uc_GISext2) / sum(is_uc_GISext2)";0.565261683433083;0.575824893305306;0.842362402873609;0.700104623285456
+205;lcz_5_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[4]; value4uc: sum((LCZ == 5) * is_uc_GISext2) / sum(is_uc_GISext2)";0.0701005984973895;0.223819988534302;0.102102477851264;0.282267403194775
+206;lcz_6_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[5]; value4uc: sum((LCZ == 6) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0.00328842601439582;0;0.00585660860440719
+207;lcz_7_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[6]; value4uc: sum((LCZ == 7) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+208;lcz_8_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[7]; value4uc: sum((LCZ == 8) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+209;lcz_9_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[8]; value4uc: sum((LCZ == 9) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+210;lcz_10_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[9]; value4uc: sum((LCZ == 10) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+211;lcz_11_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[10]; value4uc: sum((LCZ == 11) * is_uc_GISext2) / sum(is_uc_GISext2)";0.0544377944734496;0.0505207338047009;0.00133927136515578;0.000382923918933428
+212;lcz_12_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[11]; value4uc: sum((LCZ == 12) * is_uc_GISext2) / sum(is_uc_GISext2)";0.310199923596078;0.132118287789031;0.0541958479099707;0.00865124409442189
+213;lcz_13_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[12]; value4uc: sum((LCZ == 13) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+214;lcz_14_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[13]; value4uc: sum((LCZ == 14) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0.0144276705522645;0;0.00273719690200561
+215;lcz_15_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[14]; value4uc: sum((LCZ == 15) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+216;lcz_16_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[15]; value4uc: sum((LCZ == 16) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
+217;lcz_17_area_fraction;1;params_msk_2025_final.tif;"value: LC_FR_LCZ[16]; value4uc: sum((LCZ == 17) * is_uc_GISext2) / sum(is_uc_GISext2)";0;0;0;0
