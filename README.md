@@ -4,7 +4,7 @@
 > **This public repository contains a demo of UrbanFluxesNE. Moscow radiation observations are excluded.**
 >
 > - **Moscow region.** November–December 2020 and June–August 2022.
-> - **Tomsk.** June 2025 and November 2025–February 2026.
+> - **Tomsk.** June–August 2025 and November 2025–February 2026.
 > - **Beijing region.** December 2023–January 2024 and June 2024.
 >
 > The periods follow each region's local calendar. CSV timestamps are in UTC. Coverage varies by site, height and variable.
