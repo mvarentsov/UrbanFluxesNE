@@ -3,6 +3,8 @@
 > [!CAUTION]
 > **This public repository contains a demo of UrbanFluxesNE. Moscow radiation observations are excluded.**
 >
+> The RAD-MSU measurement setup is described in [Piskunova et al. (2024)](https://doi.org/10.3390/atmos15020144).
+>
 > - **Moscow region.** November–December 2020 and June–August 2022.
 > - **Tomsk.** June–August 2025 and November 2025–February 2026.
 > - **Beijing region.** December 2023–January 2024 and June 2024.
