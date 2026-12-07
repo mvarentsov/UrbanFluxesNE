@@ -6,7 +6,7 @@
 > The RAD-MSU measurement setup is described in [Piskunova et al. (2024)](https://doi.org/10.3390/atmos15020144).
 >
 > - **Moscow region.** November–December 2020 and June–August 2022.
-> - **Tomsk.** June–August 2025 and November 2025–February 2026.
+> - **Tomsk.** Full available time series.
 > - **Beijing region.** December 2023–January 2024 and June 2024.
 >
 > The periods follow each region's local calendar. CSV timestamps are in UTC. Coverage varies by site, height and variable.
